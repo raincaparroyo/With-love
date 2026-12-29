@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quieres ser mi novia?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cielo de atardecer -->
+    <div class="sky" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="cloud cloud1"></div>
+        <div class="cloud cloud2"></div>
+        <div class="cloud cloud3"></div>
+        <div class="cloud cloud4"></div>
+
+        <div class="particle particle1"></div>
+        <div class="particle particle2"></div>
+        <div class="particle particle3"></div>
+        <div class="particle particle4"></div>
+        <div class="particle particle5"></div>
+        <div class="particle particle6"></div>
+        <div class="particle particle7"></div>
+        <div class="particle particle8"></div>
+
+        <div class="mini-heart mini-heart1"></div>
+        <div class="mini-heart mini-heart2"></div>
+        <div class="mini-heart mini-heart3"></div>
+    </div>
+
+    <!-- Contenido principal -->
+    <main class="content">
+        <p class="hand-note">Can you hear me calling</p>
+        <p class="lyric-line">out your name —</p>
+        <h1 class="main-text" id="mainText">¿Quieres ser mi <span class="highlight">novia</span>?</h1>
+
+        <!-- Bugcat Capoo en polaroid -->
+        <div class="polaroid">
+            <img id="capooImage" class="capoo-image" src="images/capoo-happy.gif" alt="Bugcat Capoo emocionado" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22250%22 height=%22250%22%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 font-size=%2220%22%3E🐱 Capoo%3C/text%3E%3C/svg%3E'">
+        </div>
+
+        <!-- Botones -->
+        <div class="buttons-container">
+            <button class="btn btn-yes" id="btnYes">Sí</button>
+            <button class="btn btn-no" id="btnNo">No</button>
+        </div>
+    </main>
+
+    <!-- Imagen de celebración -->
+    <div id="valentineImageContainer" class="valentine-image-container">
+        <p class="celebration-lyric">“I wanna be with you everywhere”</p>
+        <img id="valentineImage" class="valentine-image" src="day.jpg" alt="Capoo y su amigo abrazándose">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
